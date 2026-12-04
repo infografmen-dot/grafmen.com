@@ -101,6 +101,13 @@
       els.closeBtn.textContent = config.closeLabel;
     }
 
+    if (els.personalName) {
+      const hasPersonalName = Boolean(variant.personalName);
+      els.personalName.classList.toggle("is-hidden", !hasPersonalName);
+      els.personalName.classList.toggle("is-with-logo", hasPersonalName && Boolean(variant.showLogo));
+      els.personalName.textContent = variant.personalName || "";
+    }
+
     if (variant.showLogo) {
       if (els.logoLink) {
         els.logoLink.classList.remove("is-hidden");
@@ -113,16 +120,9 @@
       if (els.logoCaption) {
         els.logoCaption.textContent = variant.logoCaption || "";
       }
-      if (els.personalName) {
-        els.personalName.classList.add("is-hidden");
-      }
     } else {
       if (els.logoLink) {
         els.logoLink.classList.add("is-hidden");
-      }
-      if (els.personalName) {
-        els.personalName.classList.remove("is-hidden");
-        els.personalName.textContent = variant.personalName || "";
       }
     }
   }

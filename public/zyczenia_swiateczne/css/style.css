@@ -246,7 +246,7 @@ body {
   line-height: 1.03;
   letter-spacing: -0.03em;
   white-space: pre-line;
-  margin-bottom: clamp(12px, 2.6dvh, 24px);
+  margin-bottom: clamp(8px, 1.8dvh, 16px);
   color: var(--paper-ink);
 }
 
@@ -274,7 +274,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   margin-top: 2px;
 }
 
@@ -288,26 +288,33 @@ body {
 }
 
 .inside-logo-link {
+  position: relative;
+  z-index: 5;
   display: inline-flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 5px;
+  min-width: 164px;
+  min-height: 60px;
   text-decoration: none;
-  padding: 5px 12px;
-  border-radius: 10px;
-  transition: transform 0.25s ease, opacity 0.25s ease;
+  padding: 8px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.25s ease, opacity 0.25s ease, background-color 0.25s ease;
 }
 
 .inside-logo-link:hover,
 .inside-logo-link:focus-visible {
   transform: translateY(-1px);
-  opacity: 0.88;
+  opacity: 0.92;
+  background-color: rgba(24, 24, 26, 0.045);
   outline: none;
 }
 
 .inside-logo-img {
   display: block;
-  width: clamp(98px, 16.5dvh, 138px);
+  width: clamp(88px, 14.2dvh, 122px);
   max-width: 100%;
   height: auto;
 }
@@ -331,6 +338,34 @@ body {
   font-size: clamp(1.12rem, 2.5dvh, 1.48rem);
   letter-spacing: -0.01em;
   color: var(--paper-ink);
+}
+
+.inside-personal-name.is-with-logo {
+  font-size: clamp(0.96rem, 2.05dvh, 1.18rem);
+  font-weight: 600;
+  margin-bottom: 1px;
+}
+
+/* Zabezpieczenie dla bardzo niskich okien (np. laptop 13" ze skalowaniem Windows 150%, wys. ~600-650px) */
+@media (max-height: 680px) {
+  .inside-content {
+    bottom: 17.5%;
+    gap: 6px;
+  }
+
+  .inside-greeting {
+    font-size: clamp(1.55rem, 4.1dvh, 2.2rem);
+    margin-bottom: 6px;
+  }
+
+  .inside-wishes p {
+    font-size: clamp(0.8rem, 1.85dvh, 0.96rem);
+    line-height: 1.42;
+  }
+
+  .inside-logo-img {
+    width: clamp(82px, 13dvh, 108px);
+  }
 }
 
 .is-hidden {
@@ -437,6 +472,11 @@ body {
 .scene-front.is-open {
   pointer-events: none;
   cursor: default;
+}
+
+.scene-front.is-open .cta-wrapper,
+.scene-front.is-open .cta-button {
+  pointer-events: none;
 }
 
 .gate-door {

@@ -34,7 +34,7 @@ window.CARD_CONFIG = {
       logoAlt: "Grafmen",
       logoUrl: "https://www.grafmen.com",
       logoCaption: "www.grafmen.com",
-      personalName: ""
+      personalName: "Krzysztof Krawczyk"
     },
     family: {
       wishesParagraphs: [
