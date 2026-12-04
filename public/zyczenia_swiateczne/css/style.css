@@ -231,6 +231,12 @@ body {
   will-change: transform;
 }
 
+/* Wersja rodzinna nie ma logo pod podpisem - podnosimy blok, aby "Wesołych Świąt" siedziało między bombkami tak jak w wersji Grafmen */
+body[data-variant="family"] .inside-content {
+  bottom: 25.5%;
+  gap: clamp(11px, 2dvh, 18px);
+}
+
 .inside-ornament-line {
   width: 42px;
   height: 1.5px;
