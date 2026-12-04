@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0F0F10">
+  <title>Wesołych Świąt | Grafmen</title>
+  <meta name="description" content="Ciepłych, rodzinnych Świąt, w których czas na chwilę zwalnia. Otwórz kartkę świąteczną od Grafmen.">
+
+  <!-- Open Graph (WhatsApp, Messenger, LinkedIn, iMessage) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wesołych Świąt | Grafmen">
+  <meta property="og:description" content="Dotknij i otwórz świąteczną kartkę z życzeniami.">
+  <meta property="og:image" content="https://grafmen.com/zyczenia_swiateczne/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Fonts: Outfit & Inter (latin-ext dla polskich znaków) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Outfit:wght@500;600;700&subset=latin-ext&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-variant="business">
+  <main class="page-viewport">
+    <div class="card-stage" id="card-stage">
+      <article class="card-shell" id="card-shell" aria-label="Interaktywna kartka bożonarodzeniowa Grafmen">
+
+        <!-- Przycisk wyciszenia dźwięku (pojawia się, gdy dodasz plik assets/audio/music.mp3) -->
+        <button
+          type="button"
+          class="mute-btn"
+          id="mute-btn"
+          aria-label="Wycisz lub włącz muzykę"
+          aria-pressed="false"
+        >
+          <svg class="icon-sound" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        </button>
+
+        <!-- ================================================================
+             PLAN WEWNĘTRZNY (Jasne kremowe tło z bombkami + życzenia + Logo)
+             ================================================================ -->
+        <section class="scene-inside" id="scene-inside" aria-hidden="true">
+          <div class="inside-bg">
+            <img
+              src="assets/images/bg-inside.webp"
+              alt=""
+              width="768"
+              height="1376"
+              decoding="async"
+            >
+          </div>
+
+          <div class="inside-content">
+            <h1 class="inside-greeting" id="inside-greeting">Wesołych<br>Świąt</h1>
+
+            <div class="inside-wishes" id="inside-wishes">
+              <p>Ciepłych, rodzinnych Świąt,<br>w&nbsp;których czas na&nbsp;chwilę zwalnia.</p>
+              <p>Dużo prawdziwego odpoczynku w&nbsp;gronie bliskich oraz pomyślności i&nbsp;świeżych pomysłów w&nbsp;Nowym&nbsp;Roku.</p>
+            </div>
+
+            <div class="inside-ornament-line" aria-hidden="true"></div>
+
+            <div class="inside-signature" id="inside-signature">
+              <span class="inside-signature-intro" id="inside-signature-intro">życzy</span>
+
+              <a
+                href="https://www.grafmen.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inside-logo-link"
+                id="inside-logo-link"
+                aria-label="Odwiedź stronę Grafmen"
+              >
+                <img
+                  src="assets/logo-grafmen-dark.svg"
+                  alt="Grafmen"
+                  class="inside-logo-img"
+                  id="inside-logo-img"
+                >
+                <span class="inside-logo-caption" id="inside-logo-caption">www.grafmen.com</span>
+              </a>
+
+              <p class="inside-personal-name is-hidden" id="inside-personal-name"></p>
+            </div>
+          </div>
+
+          <button type="button" class="close-card-btn" id="close-card-btn">
+            Zamknij kartkę
+          </button>
+        </section>
+
+        <!-- ================================================================
+             PLAN PRZEDNI (Dwuskrzydłowe wrota 3D - Gatefold)
+             ================================================================ -->
+        <section class="scene-front" id="scene-front" aria-label="Okładka kartki świątecznej">
+          <div class="gate-door gate-door--left" id="gate-door-left">
+            <div class="gate-door-media">
+              <img
+                src="assets/images/front-card.webp"
+                alt="Świąteczna wycinanka 3D z choinką"
+                width="1080"
+                height="1935"
+                fetchpriority="high"
+              >
+            </div>
+            <div class="door-shade" aria-hidden="true"></div>
+          </div>
+
+          <div class="gate-door gate-door--right" id="gate-door-right">
+            <div class="gate-door-media">
+              <img
+                src="assets/images/front-card.webp"
+                alt=""
+                width="1080"
+                height="1935"
+                fetchpriority="high"
+              >
+            </div>
+            <div class="door-shade" aria-hidden="true"></div>
+          </div>
+
+          <!-- Przycisk CTA na wysokości pnia choinki -->
+          <div class="cta-wrapper" id="cta-wrapper">
+            <button type="button" class="cta-button" id="open-card-btn">
+              <span class="cta-dot" aria-hidden="true"></span>
+              <span id="cta-label">Otwórz kartkę</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Śnieg i złote drobinki na <canvas> -->
+        <canvas class="snow-canvas" id="snow-canvas" aria-hidden="true"></canvas>
+
+        <!-- Subtelna poświata podążająca za kursorem (Desktop) -->
+        <div class="card-sheen" id="card-sheen" aria-hidden="true"></div>
+
+      </article>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
