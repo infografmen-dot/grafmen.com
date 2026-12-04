@@ -60,10 +60,10 @@ window.CARD_CONFIG = {
     openDurationSec: 1.2
   },
 
-  // Ścieżki i ustawienia audio (działa bez błędów, dopóki nie wrzucisz plików MP3)
+  // Ścieżki i ustawienia audio (puste sfxPaperSrc = zero zbędnych zapytań 404)
   audio: {
     musicSrc: "/zyczenia_swiateczne/assets/audio/music.mp3",
-    sfxPaperSrc: "/zyczenia_swiateczne/assets/audio/sfx-paper.mp3",
+    sfxPaperSrc: "",
     musicVolume: 0.42,
     sfxVolume: 0.55,
     fadeInDurationMs: 1200
