@@ -30,7 +30,7 @@ window.CARD_CONFIG = {
       ],
       signatureIntro: "życzy",
       showLogo: true,
-      logoSrc: "assets/logo-grafmen-dark.svg",
+      logoSrc: "/zyczenia_swiateczne/assets/logo-grafmen-dark.svg",
       logoAlt: "Grafmen",
       logoUrl: "https://www.grafmen.com",
       logoCaption: "www.grafmen.com",
@@ -62,8 +62,8 @@ window.CARD_CONFIG = {
 
   // Ścieżki i ustawienia audio (działa bez błędów, dopóki nie wrzucisz plików MP3)
   audio: {
-    musicSrc: "assets/audio/music.mp3",
-    sfxPaperSrc: "assets/audio/sfx-paper.mp3",
+    musicSrc: "/zyczenia_swiateczne/assets/audio/music.mp3",
+    sfxPaperSrc: "/zyczenia_swiateczne/assets/audio/sfx-paper.mp3",
     musicVolume: 0.42,
     sfxVolume: 0.55,
     fadeInDurationMs: 1200
