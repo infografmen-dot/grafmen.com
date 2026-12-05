@@ -540,42 +540,9 @@
       }, 1.28);
   }
 
-  function enterMobileFullscreen() {
-    if (supportsDesktopHover) return;
-    if (config.animation && config.animation.fullscreenOnMobileOpen === false) return;
-    if (document.fullscreenElement || document.webkitFullscreenElement) return;
-
-    const docEl = document.documentElement;
-    try {
-      if (typeof docEl.requestFullscreen === "function") {
-        const res = docEl.requestFullscreen({ navigationUI: "hide" });
-        if (res && typeof res.catch === "function") {
-          res.catch(function () {});
-        }
-      } else if (typeof docEl.webkitRequestFullscreen === "function") {
-        docEl.webkitRequestFullscreen();
-      }
-    } catch (_) {}
-  }
-
-  function exitMobileFullscreen() {
-    if (!document.fullscreenElement && !document.webkitFullscreenElement) return;
-    try {
-      if (typeof document.exitFullscreen === "function") {
-        const res = document.exitFullscreen();
-        if (res && typeof res.catch === "function") {
-          res.catch(function () {});
-        }
-      } else if (typeof document.webkitExitFullscreen === "function") {
-        document.webkitExitFullscreen();
-      }
-    } catch (_) {}
-  }
-
   function handleOpenCard() {
     if (isOpen) return;
     triggerAudioOnUserGesture();
-    enterMobileFullscreen();
 
     if (openTimeline) {
       openTimeline.timeScale(1).play();
@@ -588,7 +555,6 @@
   function handleCloseCard(e) {
     if (e) e.stopPropagation();
     if (!isOpen) return;
-    exitMobileFullscreen();
 
     if (openTimeline) {
       openTimeline.timeScale(1.6).reverse();

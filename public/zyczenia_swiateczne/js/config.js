@@ -57,8 +57,7 @@ window.CARD_CONFIG = {
     parallaxCtaShiftPx: 8,
     parallaxInsideShiftPx: 6,
     snowCount: 40,
-    openDurationSec: 1.2,
-    fullscreenOnMobileOpen: true
+    openDurationSec: 1.2
   },
 
   // Ścieżki i ustawienia audio (puste sfxPaperSrc = zero zbędnych zapytań 404)
