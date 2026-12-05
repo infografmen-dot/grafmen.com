@@ -237,6 +237,13 @@ body[data-variant="family"] .inside-content {
   gap: clamp(11px, 2dvh, 18px);
 }
 
+@media (min-width: 640px) and (min-height: 540px) {
+  body[data-variant="family"] .inside-content {
+    bottom: 22%;
+    gap: clamp(10px, 1.7dvh, 15px);
+  }
+}
+
 .inside-ornament-line {
   width: 42px;
   height: 1.5px;
