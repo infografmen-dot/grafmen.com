@@ -1,7 +1,7 @@
 {
   "slug": "jd-ubezpieczenia",
   "title": "JD Ubezpieczenia",
-  "description": "Logo i materiały firmowe dla marki ubezpieczeniowej. Identyfikacja łączy inicjały z motywem ochrony i porządkuje komunikację marki.",
+  "description": "Logo i materiały firmowe dla marki ubezpieczeniowej.\nIdentyfikacja łączy inicjały z motywem ochrony i porządkuje komunikację marki.",
   "category": "Logo / branding",
   "year": "",
   "cover": "assets/portfolio/jd-ubezpieczenia.webp",
@@ -26,11 +26,18 @@
       "height": 576
     },
     {
-      "src": "assets/portfolio/jd-ubezpieczenia/Mock-up_Id_3_www.jpg",
-      "alt": "Teczka ofertowa JD Ubezpieczenia",
-      "caption": "Teczka firmowa na dokumenty i polisy klientów.",
-      "width": 1024,
-      "height": 576
+      "src": "assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5.webp",
+      "alt": "Komplet materiałów firmowych JD Ubezpieczenia: teczka, papier firmowy, koperty i wizytówki",
+      "caption": "Komplet materiałów firmowych: teczka, papier firmowy, koperty i wizytówki.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b.webp",
+      "alt": "Rozłożona teczka ofertowa JD Ubezpieczenia z motywem rodzinnym",
+      "caption": "Wnętrze i rozkładówka teczki ofertowej z motywem rodzinnym.",
+      "width": 1600,
+      "height": 900
     }
   ],
   "result_title": "Identyfikacja wizualna dla doradcy.",
@@ -42,6 +49,5 @@
   "external_url": "",
   "external_label": "",
   "next_url": "../katalog-drew-art/index.html",
-  "next_title": "Katalog Drew-Art",
-  "missing_gallery_slots": 1
+  "next_title": "Katalog Drew-Art"
 }

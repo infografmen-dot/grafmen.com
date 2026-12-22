@@ -862,37 +862,83 @@
     ],
     "srcset": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_1_www-360w.webp 360w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_1_www-480w.webp 480w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_1_www-800w.webp 800w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_1_www.jpg 1024w"
   },
-  "assets/portfolio/jd-ubezpieczenia/Mock-up_Id_3_www.jpg": {
-    "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_3_www.jpg",
-    "width": 1024,
-    "height": 576,
+  "assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5.webp": {
+    "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5.webp",
+    "width": 1600,
+    "height": 900,
     "aspectRatio": 1.7778,
     "isVertical": false,
-    "sizeKb": 68,
+    "sizeKb": 64,
     "variants": [
       {
         "width": 360,
-        "height": 203,
-        "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_3_www-360w.webp",
-        "sizeKb": 4,
+        "height": 202,
+        "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5-360w.webp",
+        "sizeKb": 5,
         "format": "webp"
       },
       {
         "width": 480,
         "height": 270,
-        "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_3_www-480w.webp",
-        "sizeKb": 7,
+        "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5-480w.webp",
+        "sizeKb": 8,
         "format": "webp"
       },
       {
         "width": 800,
         "height": 450,
-        "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_3_www-800w.webp",
-        "sizeKb": 14,
+        "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5-800w.webp",
+        "sizeKb": 17,
+        "format": "webp"
+      },
+      {
+        "width": 1200,
+        "height": 675,
+        "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5-1200w.webp",
+        "sizeKb": 27,
         "format": "webp"
       }
     ],
-    "srcset": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_3_www-360w.webp 360w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_3_www-480w.webp 480w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_3_www-800w.webp 800w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_3_www.jpg 1024w"
+    "srcset": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5-360w.webp 360w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5-480w.webp 480w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5-800w.webp 800w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5-1200w.webp 1200w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_5.webp 1600w"
+  },
+  "assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b.webp": {
+    "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b.webp",
+    "width": 1600,
+    "height": 900,
+    "aspectRatio": 1.7778,
+    "isVertical": false,
+    "sizeKb": 95,
+    "variants": [
+      {
+        "width": 360,
+        "height": 202,
+        "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b-360w.webp",
+        "sizeKb": 8,
+        "format": "webp"
+      },
+      {
+        "width": 480,
+        "height": 270,
+        "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b-480w.webp",
+        "sizeKb": 12,
+        "format": "webp"
+      },
+      {
+        "width": 800,
+        "height": 450,
+        "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b-800w.webp",
+        "sizeKb": 26,
+        "format": "webp"
+      },
+      {
+        "width": 1200,
+        "height": 675,
+        "src": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b-1200w.webp",
+        "sizeKb": 41,
+        "format": "webp"
+      }
+    ],
+    "srcset": "/assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b-360w.webp 360w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b-480w.webp 480w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b-800w.webp 800w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b-1200w.webp 1200w, /assets/portfolio/jd-ubezpieczenia/Mock-up_Id_6b.webp 1600w"
   },
   "assets/portfolio/full/kancelaria-lampa.webp": {
     "src": "/assets/portfolio/full/kancelaria-lampa.webp",
@@ -1746,6 +1792,123 @@
       }
     ],
     "srcset": "/assets/portfolio/szkola-best-360w.webp 360w, /assets/portfolio/szkola-best-480w.webp 480w, /assets/portfolio/szkola-best-800w.webp 800w, /assets/portfolio/szkola-best-1200w.webp 1200w, /assets/portfolio/szkola-best.png 1902w"
+  },
+  "assets/portfolio/szkola-best/szkola-best-metoda.webp": {
+    "src": "/assets/portfolio/szkola-best/szkola-best-metoda.webp",
+    "width": 1400,
+    "height": 628,
+    "aspectRatio": 2.2293,
+    "isVertical": false,
+    "sizeKb": 67,
+    "variants": [
+      {
+        "width": 360,
+        "height": 161,
+        "src": "/assets/portfolio/szkola-best/szkola-best-metoda-360w.webp",
+        "sizeKb": 7,
+        "format": "webp"
+      },
+      {
+        "width": 480,
+        "height": 215,
+        "src": "/assets/portfolio/szkola-best/szkola-best-metoda-480w.webp",
+        "sizeKb": 11,
+        "format": "webp"
+      },
+      {
+        "width": 800,
+        "height": 359,
+        "src": "/assets/portfolio/szkola-best/szkola-best-metoda-800w.webp",
+        "sizeKb": 23,
+        "format": "webp"
+      },
+      {
+        "width": 1200,
+        "height": 538,
+        "src": "/assets/portfolio/szkola-best/szkola-best-metoda-1200w.webp",
+        "sizeKb": 40,
+        "format": "webp"
+      }
+    ],
+    "srcset": "/assets/portfolio/szkola-best/szkola-best-metoda-360w.webp 360w, /assets/portfolio/szkola-best/szkola-best-metoda-480w.webp 480w, /assets/portfolio/szkola-best/szkola-best-metoda-800w.webp 800w, /assets/portfolio/szkola-best/szkola-best-metoda-1200w.webp 1200w, /assets/portfolio/szkola-best/szkola-best-metoda.webp 1400w"
+  },
+  "assets/portfolio/szkola-best/szkola-best-proces.webp": {
+    "src": "/assets/portfolio/szkola-best/szkola-best-proces.webp",
+    "width": 1400,
+    "height": 983,
+    "aspectRatio": 1.4242,
+    "isVertical": false,
+    "sizeKb": 60,
+    "variants": [
+      {
+        "width": 360,
+        "height": 253,
+        "src": "/assets/portfolio/szkola-best/szkola-best-proces-360w.webp",
+        "sizeKb": 6,
+        "format": "webp"
+      },
+      {
+        "width": 480,
+        "height": 337,
+        "src": "/assets/portfolio/szkola-best/szkola-best-proces-480w.webp",
+        "sizeKb": 10,
+        "format": "webp"
+      },
+      {
+        "width": 800,
+        "height": 562,
+        "src": "/assets/portfolio/szkola-best/szkola-best-proces-800w.webp",
+        "sizeKb": 20,
+        "format": "webp"
+      },
+      {
+        "width": 1200,
+        "height": 843,
+        "src": "/assets/portfolio/szkola-best/szkola-best-proces-1200w.webp",
+        "sizeKb": 35,
+        "format": "webp"
+      }
+    ],
+    "srcset": "/assets/portfolio/szkola-best/szkola-best-proces-360w.webp 360w, /assets/portfolio/szkola-best/szkola-best-proces-480w.webp 480w, /assets/portfolio/szkola-best/szkola-best-proces-800w.webp 800w, /assets/portfolio/szkola-best/szkola-best-proces-1200w.webp 1200w, /assets/portfolio/szkola-best/szkola-best-proces.webp 1400w"
+  },
+  "assets/portfolio/szkola-best/szkola-best-faq.webp": {
+    "src": "/assets/portfolio/szkola-best/szkola-best-faq.webp",
+    "width": 1400,
+    "height": 746,
+    "aspectRatio": 1.8767,
+    "isVertical": false,
+    "sizeKb": 40,
+    "variants": [
+      {
+        "width": 360,
+        "height": 192,
+        "src": "/assets/portfolio/szkola-best/szkola-best-faq-360w.webp",
+        "sizeKb": 4,
+        "format": "webp"
+      },
+      {
+        "width": 480,
+        "height": 256,
+        "src": "/assets/portfolio/szkola-best/szkola-best-faq-480w.webp",
+        "sizeKb": 7,
+        "format": "webp"
+      },
+      {
+        "width": 800,
+        "height": 426,
+        "src": "/assets/portfolio/szkola-best/szkola-best-faq-800w.webp",
+        "sizeKb": 14,
+        "format": "webp"
+      },
+      {
+        "width": 1200,
+        "height": 639,
+        "src": "/assets/portfolio/szkola-best/szkola-best-faq-1200w.webp",
+        "sizeKb": 24,
+        "format": "webp"
+      }
+    ],
+    "srcset": "/assets/portfolio/szkola-best/szkola-best-faq-360w.webp 360w, /assets/portfolio/szkola-best/szkola-best-faq-480w.webp 480w, /assets/portfolio/szkola-best/szkola-best-faq-800w.webp 800w, /assets/portfolio/szkola-best/szkola-best-faq-1200w.webp 1200w, /assets/portfolio/szkola-best/szkola-best-faq.webp 1400w"
   },
   "assets/portfolio/full/te-solutions.webp": {
     "src": "/assets/portfolio/full/te-solutions.webp",

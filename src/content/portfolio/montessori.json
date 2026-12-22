@@ -1,7 +1,7 @@
 {
   "slug": "montessori",
   "title": "Montessori.com.pl",
-  "description": "Strona placówki Montessori w Przemyślu, z informacjami dla rodziców i uporządkowaną ofertą.",
+  "description": "Strona przedszkola Montessori w Przemyślu, z informacjami dla rodziców i uporządkowaną ofertą.",
   "category": "Strona WWW",
   "year": "",
   "cover": "assets/portfolio/full/screenshot-montessori.webp",
@@ -15,10 +15,19 @@
     "Stworzenie responsywnej strony internetowej opartej na systemie CMS WordPress.",
     "Opracowanie grafiki i layoutu uwzględniającego specyfikę pedagogiki Montessori.",
     "Projekt podstron: oferta przedszkola, metoda pracy, kadra pedagogiczna, cennik i lokalizacja.",
-    "Formularz kontaktowy umożliwiający zgłoszenie dziecka bezpośrednio ze strony.",
     "Podstawowa optymalizacja SEO oraz integracja z profilami społecznościowymi."
   ],
-  "gallery": [],
+  "gallery": [
+    {
+      "type": "video",
+      "src": "assets/portfolio/montessori/montessori-promo.mp4",
+      "poster": "assets/portfolio/montessori/montessori-promo-poster.webp",
+      "alt": "Animowana prezentacja strony Montessori.com.pl przygotowana w After Effects",
+      "caption": "Krótki film promocyjny prezentujący stronę internetową przedszkola Montessori.",
+      "width": 1440,
+      "height": 810
+    }
+  ],
   "result_title": "Serwis informacyjny placówki.",
   "result": [
     "Wdrożono stronę WWW placówki opartą na systemie WordPress, prezentującą misję, grupy przedszkolne oraz zasady rekrutacji."
@@ -28,6 +37,5 @@
   "external_url": "https://montessori.com.pl/",
   "external_label": "Otwórz stronę Montessori.com.pl",
   "next_url": "../piworob/index.html",
-  "next_title": "Piworób",
-  "missing_gallery_slots": 3
+  "next_title": "Piworób"
 }

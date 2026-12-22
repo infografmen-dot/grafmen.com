@@ -19,11 +19,25 @@
   ],
   "gallery": [
     {
-      "src": "assets/portfolio/szkola-best/szkola-best.png",
-      "alt": "Strona główna szkola.best",
-      "caption": "Strona główna z prezentacją oferty kursów językowych.",
-      "width": 1902,
-      "height": 1080
+      "src": "assets/portfolio/szkola-best/szkola-best-metoda.webp",
+      "alt": "Sekcja metody nauczania i kluczowych liczb szkoły szkola.best",
+      "caption": "Prezentacja metody nauczania oraz kluczowych liczb szkoły.",
+      "width": 1400,
+      "height": 628
+    },
+    {
+      "src": "assets/portfolio/szkola-best/szkola-best-proces.webp",
+      "alt": "Sekcja procesu rozpoczęcia korepetycji w 3 krokach na szkola.best",
+      "caption": "Przejrzysty proces rozpoczęcia współpracy w 3 krokach.",
+      "width": 1400,
+      "height": 983
+    },
+    {
+      "src": "assets/portfolio/szkola-best/szkola-best-faq.webp",
+      "alt": "Sekcja najczęstszych pytań FAQ na stronie szkola.best",
+      "caption": "Sekcja najczęstszych pytań rodziców i uczniów (FAQ).",
+      "width": 1400,
+      "height": 746
     }
   ],
   "result_title": "Strona szkoły języka angielskiego.",

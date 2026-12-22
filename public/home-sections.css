@@ -163,7 +163,7 @@
 .faq-list summary.faq-summary-js::after{display:none}
 /* Body wrapper */
 .faq-list .faq-body{will-change:height}
-.faq-list details p{max-width:650px;margin:-4px 48px 24px 0;color:#62626b}
+.faq-list details p{max-width:650px;margin:-4px 48px 24px 0;color:#62626b;font-size:var(--type-lead);line-height:var(--type-lead-lh)}
 .faq-list details p a{color:var(--orange);text-decoration:underline;text-underline-offset:3px}
 .faq-list details p a:hover{text-decoration:none}
 /* Keyboard focus on summary */

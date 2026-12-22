@@ -72,6 +72,20 @@ export const portfolioEn: Record<string, ProjectEn> = {
       "Online enrolment forms and social media integration.",
       "Mobile optimization for quick browsing on smartphones."
     ],
+    gallery: [
+      {
+        alt: "Teaching methodology and key school metrics on szkola.best",
+        caption: "Presentation of teaching methodology and key school metrics."
+      },
+      {
+        alt: "Three-step onboarding process section on szkola.best",
+        caption: "Clear 3-step onboarding flow from first contact to regular lessons."
+      },
+      {
+        alt: "Frequently asked questions (FAQ) accordion on szkola.best",
+        caption: "Interactive FAQ section addressing common questions from parents and students."
+      }
+    ],
     result_title: "Clear website for a language school.",
     result: [
       "A user-friendly website presenting course proficiency levels, class schedules, and school contact details."
@@ -81,7 +95,7 @@ export const portfolioEn: Record<string, ProjectEn> = {
 
   "hiker": {
     title: "Hiker",
-    description: "Visual identity and promotional video for an outdoor brand. From geometric logo construction to corporate stationery, logo animation, and outdoor cinematography.",
+    description: "Visual identity and promotional video for an outdoor brand.\nFrom geometric logo construction to corporate stationery, logo animation, and video production.",
     category: "Visual identity and video",
     cover_alt: "Hiker brand identity on corporate stationery and gear",
     brief_title: "A brand close to nature.",
@@ -94,7 +108,7 @@ export const portfolioEn: Record<string, ProjectEn> = {
       "Colour palette and mark variants for all mediums.",
       "Identity guidelines applied across stationery and branded gear.",
       "Logo motion graphics produced in After Effects.",
-      "Promotional film production shot on mountain location."
+      "Promotional film production."
     ],
     gallery: [
       {
@@ -156,7 +170,7 @@ export const portfolioEn: Record<string, ProjectEn> = {
 
   "jd-ubezpieczenia": {
     title: "JD Ubezpieczenia",
-    description: "Logo and corporate stationery for an insurance advisory brand. The identity combines initials with a shield protection motif to build client confidence.",
+    description: "Logo and corporate stationery for an insurance advisory brand.\nThe identity combines initials with a shield protection motif to build client confidence.",
     category: "Logo / branding",
     cover_alt: "JD Ubezpieczenia Joanna Dywan logo",
     brief_title: "Trust and security in insurance advisory.",
@@ -176,8 +190,12 @@ export const portfolioEn: Record<string, ProjectEn> = {
         caption: "Corporate business cards on tactile card stock."
       },
       {
-        alt: "JD Ubezpieczenia presentation folder",
-        caption: "Branded folder for client policy documents."
+        alt: "Complete JD Ubezpieczenia corporate stationery set: folder, letterhead, envelopes, and business cards",
+        caption: "Complete corporate stationery set: presentation folder, letterhead, envelopes, and business cards."
+      },
+      {
+        alt: "Unfolded JD Ubezpieczenia presentation folder with family motif",
+        caption: "Unfolded presentation folder layout featuring a warm family motif."
       }
     ],
     result_title: "Visual identity for an insurance advisor.",
@@ -241,6 +259,12 @@ export const portfolioEn: Record<string, ProjectEn> = {
       "Gentle pastel aesthetic and legible typography.",
       "Interactive gallery, timetable, and meal plan displays.",
       "Mobile-first responsive architecture."
+    ],
+    gallery: [
+      {
+        alt: "Animated presentation of Montessori.com.pl website created in After Effects",
+        caption: "Short promotional video showcasing the Montessori nursery website."
+      }
     ],
     result_title: "Informative website for the nursery.",
     result: [

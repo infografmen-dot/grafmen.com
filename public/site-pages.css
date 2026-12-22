@@ -130,7 +130,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b8
  .portfolio-full .full-card{grid-column:1 / -1;grid-row:auto;margin-top:0}
 }
 .bio-copy{max-width:760px}
-.bio-copy p{color:#62626b;line-height:1.7}
+.bio-copy p{color:#62626b;font-size:20px;line-height:1.6}
 .principles-list{padding-left:1.2em;color:#62626b;line-height:1.7}
 .principles-list li+li{margin-top:16px}
 .testimonials-section .home-inner{display:block}
@@ -269,7 +269,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b8
  .contact-brief{padding:28px}
  .branding-example img{max-height:480px}
 }
-@media(max-width:560px){.form-row{grid-template-columns:1fr}.contact-brief{padding:24px 20px 36px}.scope-list li{font-size:18px}.project-next .text-link{font-size:15px;max-width:100%}}
+@media(max-width:560px){.form-row{grid-template-columns:1fr}.contact-brief{padding:24px 20px 36px}.scope-list li,.bio-copy p{font-size:18px}.project-next .text-link{font-size:15px;max-width:100%}}
 
 /* Shared round 2 adjustments: header, heading rhythm and navigation. */
 :root{--section-heading-gap:40px;--sticky-header-offset:128px}

@@ -17,7 +17,29 @@
     "Wdrożenie formularza zapisu i integracja z mediami społecznościowymi.",
     "Optymalizacja mobilna pod kątem szybkiego przeglądania na telefonach."
   ],
-  "gallery": [],
+  "gallery": [
+    {
+      "src": "assets/portfolio/szkola-best/szkola-best-metoda.webp",
+      "alt": "Sekcja metody nauczania i kluczowych liczb szkoły szkola.best",
+      "caption": "Prezentacja metody nauczania oraz kluczowych liczb szkoły.",
+      "width": 1400,
+      "height": 628
+    },
+    {
+      "src": "assets/portfolio/szkola-best/szkola-best-proces.webp",
+      "alt": "Sekcja procesu rozpoczęcia korepetycji w 3 krokach na szkola.best",
+      "caption": "Przejrzysty proces rozpoczęcia współpracy w 3 krokach.",
+      "width": 1400,
+      "height": 983
+    },
+    {
+      "src": "assets/portfolio/szkola-best/szkola-best-faq.webp",
+      "alt": "Sekcja najczęstszych pytań FAQ na stronie szkola.best",
+      "caption": "Sekcja najczęstszych pytań rodziców i uczniów (FAQ).",
+      "width": 1400,
+      "height": 746
+    }
+  ],
   "result_title": "Strona szkoły języka angielskiego.",
   "result": [
     "Powstała strona internetowa prezentująca poziomy zaawansowania kursów językowych, grafik zajęć oraz dane kontaktowe szkoły."
@@ -27,6 +49,5 @@
   "external_url": "https://szkola.best/",
   "external_label": "Otwórz stronę szkola.best",
   "next_url": "../drew-art/index.html",
-  "next_title": "Drew-Art",
-  "missing_gallery_slots": 3
+  "next_title": "Drew-Art"
 }

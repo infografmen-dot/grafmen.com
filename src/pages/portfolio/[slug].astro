@@ -39,7 +39,8 @@ const { project, prevProject, nextProject } = Astro.props;
 const p = project.data;
 
 const title = `${p.title} | Portfolio`;
-const description = p.description;
+const description = p.description.replace(/\n+/g, ' ');
+const leadLines = p.description.split('\n');
 const coverSrc = p.cover.startsWith('/') ? p.cover : `/${p.cover}`;
 const ogImage = `https://grafmen.com${coverSrc}`;
 
@@ -73,7 +74,7 @@ const coverSrcset = coverInfo?.srcset || '';
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": p.title,
-      "description": p.description,
+      "description": description,
       "url": `https://grafmen.com/portfolio/${p.slug}/`,
       "image": `https://grafmen.com${coverSrc}`,
       "creator": {
@@ -92,7 +93,11 @@ const coverSrcset = coverInfo?.srcset || '';
         </nav>
         <p class="home-kicker">{p.category}{p.year ? ` / ${p.year}` : ''}</p>
         <h1>{fixOrphans(p.title)}</h1>
-        <p class="home-lead">{fixOrphans(p.description)}</p>
+        <p class="home-lead">
+          {leadLines.map((line, i) => (
+            <>{i > 0 && <br />}{fixOrphans(line)}</>
+          ))}
+        </p>
       </section>
 
       <!-- 2. GŁÓWNE ZDJĘCIE (COVER) -->
@@ -160,7 +165,7 @@ const coverSrcset = coverInfo?.srcset || '';
         <div class="home-inner compact-grid">
           <div>
             <p class="home-kicker">ZAKRES</p>
-            <h2>Co zrobiłem</h2>
+            <h2>Co wykonałem</h2>
           </div>
           <ul class="scope-list">
             {p.deliverables.map((item) => (
@@ -190,7 +195,7 @@ const coverSrcset = coverInfo?.srcset || '';
                   return (
                     <figure class={isVertical ? 'gallery-item-vertical' : undefined}>
                       <video
-                        class={p.slug === 'hiker' ? 'scroll-autoplay-video' : undefined}
+                        class="scroll-autoplay-video"
                         src={itemSrc}
                         poster={posterSrc}
                         width={item.width || 1920}
